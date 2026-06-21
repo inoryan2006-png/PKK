@@ -1,0 +1,1125 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>PKK Desa Bulukerto - Kecamatan Bumiaji, Kota Batu</title>
+  <meta name="description" content="Portal Informasi Resmi PKK Desa Bulukerto, Kecamatan Bumiaji, Kota Batu. Pusat informasi kegiatan, program kerja, dan manajemen PKK." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- =====================================================
+       TOP INFO BAR
+       ===================================================== -->
+  <div id="top-info-bar">
+    <div class="info-bar-inner">
+      <div class="info-bar-left">
+        <span class="info-item">
+          <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07A19.5 19.5 0 0 1 4.69 15a19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 3.6 4h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 11.91a16 16 0 0 0 5.91 5.91l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 18.92z"></path></svg>
+          0813-2732-6063
+        </span>
+        <span class="info-item">
+          <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path><polyline points="22,6 12,13 2,6"></polyline></svg>
+          pkk.bulukerto@gmail.com
+        </span>
+      </div>
+      <div class="info-bar-right">
+        <span>© PKK Desa Bulukerto</span>
+      </div>
+    </div>
+  </div>
+
+  <!-- =====================================================
+       MAIN HEADER & NAVIGATION
+       ===================================================== -->
+  <header id="main-header">
+    <div class="header-inner">
+      <!-- Logo & Identity -->
+      <div class="header-logo">
+        <div class="logo-emblem">
+          <img src="logo_pkk.jpg" alt="Logo PKK" style="width:50px;height:50px;object-fit:contain;" />
+        </div>
+        <div class="logo-text">
+          <span class="logo-main">PKK Desa Bulukerto</span>
+          <span class="logo-sub">Kec. Bumiaji · Kota Batu</span>
+        </div>
+      </div>
+
+      <!-- Hamburger (mobile) -->
+      <button class="hamburger" id="hamburger-btn" aria-label="Toggle menu">
+        <span></span><span></span><span></span>
+      </button>
+
+      <!-- Navigation -->
+      <nav id="main-nav">
+        <ul class="nav-list">
+          <li><a href="#beranda" class="nav-link active">BERANDA</a></li>
+          <li class="has-dropdown">
+            <a href="#" class="nav-link dropdown-trigger">PROFIL PKK <svg xmlns="http://www.w3.org/2000/svg" width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"></polyline></svg></a>
+            <ul class="dropdown-menu">
+              <li><a href="#struktur-organisasi" class="dropdown-item" data-page="struktur">Struktur Organisasi</a></li>
+              <li><a href="#visi-misi" class="dropdown-item" data-page="visimisi">Visi & Misi PKK</a></li>
+            </ul>
+          </li>
+          <li class="has-dropdown">
+            <a href="#" class="nav-link dropdown-trigger">PROGRAM KERJA <svg xmlns="http://www.w3.org/2000/svg" width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"></polyline></svg></a>
+            <ul class="dropdown-menu">
+              <li><a href="#pokja1" class="dropdown-item" data-page="pokja1">Pokja 1</a></li>
+              <li><a href="#pokja2" class="dropdown-item" data-page="pokja2">Pokja 2</a></li>
+              <li><a href="#pokja3" class="dropdown-item" data-page="pokja3">Pokja 3</a></li>
+              <li><a href="#pokja4" class="dropdown-item" data-page="pokja4">Pokja 4</a></li>
+            </ul>
+          </li>
+          <li><a href="#galeri" class="nav-link">GALERI</a></li>
+          <li><a href="#laporan" class="nav-link" onclick="showPage('laporan')">LAPORAN</a></li>
+          <li><a href="#kontak" class="nav-link">KONTAK</a></li>
+        </ul>
+
+        <!-- Auth section in nav -->
+        <div class="nav-auth" id="nav-auth">
+          <!-- Injected by JS based on login state -->
+        </div>
+      </nav>
+    </div>
+  </header>
+
+  <!-- =====================================================
+       FLOATING LEFT SOCIAL SHARE BAR
+       ===================================================== -->
+  <div id="social-share-bar">
+    <a href="https://facebook.com" target="_blank" class="social-btn facebook" aria-label="Facebook" title="Bagikan di Facebook">
+      <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="white"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"></path></svg>
+    </a>
+    <a href="https://wa.me/6281327326063" target="_blank" class="social-btn whatsapp" aria-label="WhatsApp" title="Chat di WhatsApp">
+      <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="white"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"></path></svg>
+    </a>
+    <a href="mailto:pkk.bulukerto@gmail.com" class="social-btn email" aria-label="Email" title="Kirim Email">
+      <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path><polyline points="22,6 12,13 2,6"></polyline></svg>
+    </a>
+  </div>
+
+  <!-- =====================================================
+       MAIN APPLICATION WRAPPER (Pages rendered by JS)
+       ===================================================== -->
+  <main id="app-main">
+
+    <!-- ===== PAGE: BERANDA ===== -->
+    <div id="page-beranda" class="page active">
+
+      <!-- HERO BANNER SECTION -->
+      <section id="hero-section">
+        <div class="hero-bg" id="hero-bg"></div>
+        <div class="hero-overlay"></div>
+        <div class="hero-content">
+          <div class="hero-badge">
+            <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon></svg>
+            Portal Resmi
+          </div>
+          <h1 class="hero-title">PKK Desa Bulukerto</h1>
+          <p class="hero-subtitle">Kecamatan Bumiaji · Kota Batu · Jawa Timur</p>
+          <p class="hero-tagline">"Bersatu, Berdaya, Berkarya untuk Keluarga Indonesia"</p>
+          <div class="hero-buttons">
+            <a href="#main-content" class="btn-hero-primary">Jelajahi Program</a>
+            <a href="#galeri" class="btn-hero-secondary">Lihat Galeri</a>
+          </div>
+          <div class="hero-stats">
+            <div class="stat-item">
+              <span class="stat-number">10</span>
+              <span class="stat-label">Pokja Aktif</span>
+            </div>
+            <div class="stat-divider"></div>
+            <div class="stat-item">
+              <span class="stat-number">250+</span>
+              <span class="stat-label">Anggota</span>
+            </div>
+            <div class="stat-divider"></div>
+            <div class="stat-item">
+              <span class="stat-number">4</span>
+              <span class="stat-label">Program Kerja</span>
+            </div>
+          </div>
+        </div>
+        <div class="hero-scroll-indicator">
+          <div class="scroll-arrow"></div>
+        </div>
+      </section>
+
+      <!-- MAIN CONTENT AREA: TWO COLUMN LAYOUT -->
+      <section id="main-content">
+        <div class="content-grid">
+
+          <!-- ===== COLUMN 1 (LEFT 70%): NEWS SECTION ===== -->
+          <div class="col-main">
+
+            <!-- FEATURED NEWS -->
+            <div class="section-header">
+              <h2 class="section-title">Berita Terakhir</h2>
+              <a href="#" class="section-more">
+                Semua Berita
+                <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#004080" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 19"></polyline></svg>
+              </a>
+            </div>
+
+            <!-- ADMIN: TAMBAH BERITA BUTTON -->
+            <!-- 
+              ADMIN ONLY CONTROL - ROLE-BASED ACCESS CONTROL
+              Tombol "+ Tambah Berita" di bawah ini HANYA dirender/tampil ketika
+              pengguna yang login memiliki role === 'admin'.
+              Untuk role 'anggota' dan 'tamu' (guest), elemen ini disembunyikan
+              dengan class CSS 'hidden' yang ditambahkan oleh JavaScript.
+            -->
+            <div class="admin-controls" id="admin-news-controls" style="display:none;">
+              <button class="btn-admin-add" id="btn-tambah-berita" onclick="openNewsForm()">
+                <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="12" y1="5" x2="12" y2="19"></line><line x1="5" y1="12" x2="19" y2="12"></line></svg>
+                Tambah Berita
+              </button>
+            </div>
+
+            <!-- NEWS LIST CONTAINER -->
+            <div id="news-list-container">
+              <!-- Injected by JavaScript -->
+            </div>
+
+            <!-- GALERI PREVIEW -->
+            <div class="section-header" style="margin-top:2.5rem;">
+              <h2 class="section-title">Galeri Kegiatan</h2>
+              <!-- 
+                ADMIN ONLY CONTROL - UPLOAD FOTO
+                Tombol "Upload Foto" di bawah ini HANYA dirender/tampil ketika
+                pengguna yang login memiliki role === 'admin'.
+                Untuk role 'anggota' dan 'tamu' (guest), tombol ini tidak tampil.
+              -->
+              <button class="btn-admin-upload" id="btn-upload-foto" style="display:none;" onclick="openGalleryUpload()">
+                <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="16 16 12 12 8 16"></polyline><line x1="12" y1="12" x2="12" y2="21"></line><path d="M20.39 18.39A5 5 0 0 0 18 9h-1.26A8 8 0 1 0 3 16.3"></path></svg>
+                Upload Foto
+              </button>
+            </div>
+            <div id="gallery-grid" class="gallery-grid">
+              <!-- Injected by JavaScript -->
+            </div>
+
+          </div>
+
+          <!-- ===== COLUMN 2 (RIGHT 30%): SIDEBAR ===== -->
+          <aside class="col-sidebar">
+
+            <!-- PENGUMUMAN -->
+            <div class="sidebar-widget">
+              <div class="widget-header">
+                <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#004080" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 8A6 6 0 0 0 6 8c0 7-3 9-3 9h18s-3-2-3-9"></path><path d="M13.73 21a2 2 0 0 1-3.46 0"></path></svg>
+                <h3>Pengumuman</h3>
+              </div>
+              <div class="widget-content">
+                <div class="announcement-item">
+                  <span class="ann-date">20 Jun 2026</span>
+                  <p>Rapat koordinasi Pokja 1 dijadwalkan pada 25 Juni 2026 pukul 09.00 WIB di Balai Desa.</p>
+                </div>
+                <div class="announcement-item">
+                  <span class="ann-date">15 Jun 2026</span>
+                  <p>Kegiatan Posyandu rutin bulan Juni akan dilaksanakan pada 22 Juni 2026.</p>
+                </div>
+                <div class="announcement-item">
+                  <span class="ann-date">10 Jun 2026</span>
+                  <p>Pelatihan keterampilan memasak & pengolahan pangan lokal untuk anggota PKK.</p>
+                </div>
+              </div>
+            </div>
+
+            <!-- QUICK LINKS -->
+            <div class="sidebar-widget">
+              <div class="widget-header">
+                <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#004080" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg>
+                <h3>Tautan Cepat</h3>
+              </div>
+              <div class="widget-content">
+                <ul class="quick-links">
+                  <li><a href="#">Portal Desa Bulukerto</a></li>
+                  <li><a href="#">PKK Kota Batu</a></li>
+                  <li><a href="#">Posyandu Desa</a></li>
+                  <li><a href="#">Pemerintah Kota Batu</a></li>
+                  <li><a href="#">TP PKK Pusat</a></li>
+                </ul>
+              </div>
+            </div>
+
+            <!-- STATISTIK -->
+            <div class="sidebar-widget widget-stats">
+              <div class="widget-header">
+                <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#004080" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="18" y1="20" x2="18" y2="10"></line><line x1="12" y1="20" x2="12" y2="4"></line><line x1="6" y1="20" x2="6" y2="14"></line></svg>
+                <h3>Statistik PKK</h3>
+              </div>
+              <div class="widget-content">
+                <div class="stat-row"><span>Total Anggota</span><strong>258</strong></div>
+                <div class="stat-row"><span>Kegiatan Bulan Ini</span><strong>12</strong></div>
+                <div class="stat-row"><span>Pokja Aktif</span><strong>4</strong></div>
+                <div class="stat-row"><span>Dusun Terjangkau</span><strong>6</strong></div>
+              </div>
+            </div>
+
+            <!-- ANGGOTA EXCLUSIVE CONTENT -->
+            <!-- 
+              ANGGOTA / ADMIN ONLY SECTION
+              Konten di bawah ini hanya tampil jika role === 'anggota' atau role === 'admin'.
+              Untuk tamu/guest, bagian ini tersembunyi.
+            -->
+            <div class="sidebar-widget widget-member" id="member-exclusive-widget" style="display:none;">
+              <div class="widget-header">
+                <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#004080" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"></path><circle cx="9" cy="7" r="4"></circle><path d="M23 21v-2a4 4 0 0 0-3-3.87"></path><path d="M16 3.13a4 4 0 0 1 0 7.75"></path></svg>
+                <h3>Area Anggota</h3>
+              </div>
+              <div class="widget-content">
+                <p class="member-greeting" id="member-greeting">Selamat datang, Anggota!</p>
+                <ul class="quick-links">
+                  <li><a href="#">📋 Absensi Kegiatan</a></li>
+                  <li><a href="#">📁 Dokumen Internal</a></li>
+                  <li><a href="#">💬 Forum Diskusi</a></li>
+                  <li><a href="#">📅 Jadwal Kegiatan</a></li>
+                </ul>
+              </div>
+            </div>
+
+          </aside>
+        </div>
+      </section>
+
+      <!-- PROGRAM KERJA PREVIEW CARDS -->
+      <section id="program-section" class="program-section">
+        <div class="section-container">
+          <div class="section-header center">
+            <h2 class="section-title">Program Kerja Utama</h2>
+            <p class="section-desc">Empat Kelompok Kerja (Pokja) PKK Desa Bulukerto bekerja secara sinergis untuk meningkatkan kesejahteraan keluarga.</p>
+          </div>
+          <div class="pokja-grid">
+            <div class="pokja-card" onclick="showPage('pokja1')">
+              <div class="pokja-icon" style="background: linear-gradient(135deg,#004080,#0066cc)">
+                <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"></path></svg>
+              </div>
+              <h3>Pokja I</h3>
+              <p>Penghayatan & Pengamalan Pancasila, Gotong Royong, dan Keagamaan</p>
+              <span class="pokja-arrow">→</span>
+            </div>
+            <div class="pokja-card" onclick="showPage('pokja2')">
+              <div class="pokja-icon" style="background: linear-gradient(135deg,#1a6b3c,#2da05a)">
+                <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"></path><polyline points="22 4 12 14.01 9 11.01"></polyline></svg>
+              </div>
+              <h3>Pokja II</h3>
+              <p>Pendidikan & Keterampilan, Pengembangan Kehidupan Berkoperasi</p>
+              <span class="pokja-arrow">→</span>
+            </div>
+            <div class="pokja-card" onclick="showPage('pokja3')">
+              <div class="pokja-icon" style="background: linear-gradient(135deg,#7b1fa2,#ab47bc)">
+                <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"></path><polyline points="9 22 9 12 15 12 15 22"></polyline></svg>
+              </div>
+              <h3>Pokja III</h3>
+              <p>Pangan, Sandang, Perumahan & Tatalaksana Rumah Tangga</p>
+              <span class="pokja-arrow">→</span>
+            </div>
+            <div class="pokja-card" onclick="showPage('pokja4')">
+              <div class="pokja-icon" style="background: linear-gradient(135deg,#c62828,#ef5350)">
+                <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M22 12h-4l-3 9L9 3l-3 9H2"></path></svg>
+              </div>
+              <h3>Pokja IV</h3>
+              <p>Kesehatan, Kelestarian Lingkungan Hidup & Perencanaan Sehat</p>
+              <span class="pokja-arrow">→</span>
+            </div>
+          </div>
+        </div>
+      </section>
+
+    </div>
+    <!-- END PAGE: BERANDA -->
+
+    <!-- ===== PAGE: STRUKTUR ORGANISASI ===== -->
+    <div id="page-struktur" class="page">
+      <div class="inner-page-wrap">
+        <div class="inner-page-header">
+          <button class="btn-back" onclick="showPage('beranda')">← Kembali</button>
+          <h1>Struktur Organisasi</h1>
+          <p>PKK Desa Bulukerto, Kecamatan Bumiaji, Kota Batu</p>
+        </div>
+        <!-- Foto Struktur Organisasi -->
+        <div class="struktur-foto-wrap">
+          <img src="foto_struktur.png" alt="Struktur Organisasi PKK Desa Bulukerto" class="struktur-foto" />
+        </div>
+      </div>
+    </div>
+
+    <!-- ===== PAGE: VISI MISI ===== -->
+    <div id="page-visimisi" class="page">
+      <div class="inner-page-wrap">
+        <div class="inner-page-header">
+          <button class="btn-back" onclick="showPage('beranda')">← Kembali</button>
+          <h1>Visi & Misi PKK</h1>
+        </div>
+        <div class="visimisi-content">
+          <div class="vm-card visi-card">
+            <div class="vm-icon">🎯</div>
+            <h2>Visi</h2>
+            <p>"Terwujudnya keluarga yang beriman dan bertaqwa kepada Tuhan Yang Maha Esa, berakhlak mulia dan berbudi luhur, sehat sejahtera, maju dan mandiri, kesetaraan dan keadilan gender serta kesadaran hukum dan lingkungan."</p>
+          </div>
+          <div class="vm-card misi-card">
+            <div class="vm-icon">🚀</div>
+            <h2>Misi</h2>
+            <ul>
+              <li>Meningkatkan mental spiritual, perilaku hidup dengan menghayati dan mengamalkan Pancasila serta meningkatkan pelaksanaan hak dan kewajiban sesuai dengan HAM, demokrasi, meningkatkan kesetiakawanan sosial dan kegotong royongan.</li>
+              <li>Meningkatkan pendidikan dan keterampilan yang diperlukan, upaya mencerdaskan kehidupan bangsa serta pendapatan keluarga.</li>
+              <li>Meningkatkan kualitas dan kuantitas pangan keluarga, mewujudkan lingkungan yang bersih dan sehat.</li>
+              <li>Meningkatkan derajat kesehatan, kelestarian lingkungan hidup serta membiasakan hidup berencana dalam semua aspek kehidupan dan perencanaan ekonomi keluarga.</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- ===== PAGE: POKJA 1 ===== -->
+    <div id="page-pokja1" class="page">
+      <div class="inner-page-wrap">
+        <div class="inner-page-header">
+          <button class="btn-back" onclick="showPage('beranda')">← Kembali</button>
+          <h1>Pokja I</h1>
+          <p>Penghayatan &amp; Pengamalan Pancasila, Gotong Royong, dan Keagamaan</p>
+        </div>
+        <div class="pokja-detail">
+          <div class="pokja-desc-card">
+            <h2>Tentang Pokja I</h2>
+            <p>Pokja I bertanggung jawab dalam bidang penghayatan dan pengamalan Pancasila, nilai-nilai gotong royong, serta pembinaan keagamaan dalam keluarga. Meliputi 4 Dukuh: Gintung, Buludendeng, Keliran, dan Cangar (4 RW, 26 RT).</p>
+          </div>
+          <div class="program-list-grid">
+            <div class="program-item"><span class="prog-num">01</span><div><h4>Keagamaan</h4><p>Pembinaan pengajian di dusun-dusun, pengajian rutin PKK setiap bulan secara bergilir di RW se-Desa Bulukerto. Mengikuti Fatayat dan Muslimat setiap bulan. Mengadakan Istighosah di dusun-dusun.</p></div></div>
+            <div class="program-item"><span class="prog-num">02</span><div><h4>Pola Asuh Anak &amp; Remaja di Era Digital (PAREDI)</h4><p>Penyuluhan PAREDI melalui Dasa Wisma, Jamaah Tahlil, pertemuan PKK, dan lembaga sekolah formal maupun non-formal.</p></div></div>
+            <div class="program-item"><span class="prog-num">03</span><div><h4>Penyuluhan Narkoba</h4><p>Bekerja sama dengan Badan Narkotika Kota Batu dan Puskesmas Kec. Bumiaji untuk penyuluhan kepada ibu-ibu tentang bahaya narkoba bagi generasi muda.</p></div></div>
+            <div class="program-item"><span class="prog-num">04</span><div><h4>Gotong Royong &amp; Simulasi</h4><p>Kerja bakti di seluruh wilayah Desa Bulukerto. Mensukseskan HKG PKK KB-Kesehatan 2025, HUT RI, dan HUT Kota Batu 2025. Simulasi di tingkat RT, RW, dan Desa.</p></div></div>
+            <div class="program-item"><span class="prog-num">05</span><div><h4>Rukun Kematian</h4><p>Pembentukan kelompok rukun kematian di tiap RW, termasuk pelatihan dan pembinaan pemulasaran jenazah.</p></div></div>
+            <div class="program-item"><span class="prog-num">06</span><div><h4>Arisan &amp; Jimpitan</h4><p>Pembentukan kelompok arisan dan jimpitan di tingkat RT/Dasa Wisma untuk meningkatkan kerukunan dan tali silaturahmi masyarakat.</p></div></div>
+            <div class="program-item"><span class="prog-num">07</span><div><h4>Posyandu Lansia</h4><p>Kegiatan Posyandu Lansia: tensi, senam lansia 2x seminggu, dan pemantauan kesehatan lansia tersebar di setiap dusun.</p></div></div>
+            <div class="program-item"><span class="prog-num">08</span><div><h4>Posyandu Remaja</h4><p>Pemeriksaan kesehatan tumbuh kembang remaja, pemberian tablet penambah darah untuk remaja perempuan, dan penyuluhan kesehatan remaja dari Puskesmas.</p></div></div>
+            <div class="program-item"><span class="prog-num">09</span><div><h4>Kegiatan Sosial</h4><p>Santunan anak yatim piatu keluarga prasejahtera, santunan orang sakit tidak mampu, dan rujukan ke Rumah Sakit bagi warga kurang mampu.</p></div></div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- ===== PAGE: POKJA 2 ===== -->
+    <div id="page-pokja2" class="page">
+      <div class="inner-page-wrap">
+        <div class="inner-page-header">
+          <button class="btn-back" onclick="showPage('beranda')">← Kembali</button>
+          <h1>Pokja II</h1>
+          <p>Pendidikan &amp; Keterampilan, Pengembangan Kehidupan Berkoperasi</p>
+        </div>
+        <div class="pokja-detail">
+          <div class="pokja-desc-card">
+            <h2>Tentang Pokja II</h2>
+            <p>Pokja II fokus pada peningkatan pendidikan dan keterampilan anggota PKK, serta pengembangan budaya berkoperasi untuk mendukung ekonomi keluarga yang mandiri dan sejahtera di Desa Bulukerto.</p>
+          </div>
+          <div class="program-list-grid">
+            <div class="program-item"><span class="prog-num">01</span><div><h4>Pendidikan &amp; Keterampilan</h4><p>Pelatihan kewanitaan, pengolahan makanan, dan pelatihan batik tulis untuk peningkatan SDM dan pemberdayaan perempuan PKK Desa Bulukerto.</p></div></div>
+            <div class="program-item"><span class="prog-num">02</span><div><h4>Perpustakaan &amp; Taman Bacaan</h4><p>Pembinaan perpustakaan di tiap dusun. Pengadaan 1.000 buku di Taman Bacaan PKK Desa Bulukerto bekerja sama dengan Dinas Perpustakaan dan Kearsipan.</p></div></div>
+            <div class="program-item"><span class="prog-num">03</span><div><h4>BKB (Bina Keluarga Balita)</h4><p>Pembinaan BKB di dusun-dusun, pelatihan kader pengajar, dan Sekolah Orang Tua Hebat (SOTH) untuk ibu-ibu dengan balita stunting.</p></div></div>
+            <div class="program-item"><span class="prog-num">04</span><div><h4>Pendidikan Anak Usia Dini</h4><p>Pendataan dan pembentukan kelompok PAUD (Pendidikan Dini Usia). Pendataan anak usia sekolah, anak putus sekolah dari tingkat dasar hingga menengah.</p></div></div>
+            <div class="program-item"><span class="prog-num">05</span><div><h4>UP2K-PKK &amp; Kampung DILAN</h4><p>Pembinaan UP2K PKK se-Desa Bulukerto, pembentukan kelompok-kelompok UP2K, dan pembentukan Kampung DILAN untuk pemberdayaan ekonomi keluarga.</p></div></div>
+            <div class="program-item"><span class="prog-num">06</span><div><h4>Koperasi</h4><p>Pelatihan dan diklat Koperasi PKK. Pengembangan koperasi simpan pinjam sebagai sarana penguatan ekonomi anggota PKK.</p></div></div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- ===== PAGE: POKJA 3 ===== -->
+    <div id="page-pokja3" class="page">
+      <div class="inner-page-wrap">
+        <div class="inner-page-header">
+          <button class="btn-back" onclick="showPage('beranda')">← Kembali</button>
+          <h1>Pokja III</h1>
+          <p>Pangan, Sandang, Perumahan &amp; Tatalaksana Rumah Tangga</p>
+        </div>
+        <div class="pokja-detail">
+          <div class="pokja-desc-card">
+            <h2>Tentang Pokja III</h2>
+            <p>Pokja III menangani kebutuhan dasar keluarga: pangan bergizi, sandang layak, serta terwujudnya rumah sehat dan lingkungan bersih. Program ini mendorong kemandirian pangan, Kawasan Rumah Pangan Lestari (KRPL), dan keterampilan sandang.</p>
+          </div>
+          <div class="program-list-grid">
+            <div class="program-item"><span class="prog-num">01</span><div><h4>Pemanfaatan Lahan Pekarangan (TOGA)</h4><p>Penyuluhan pemanfaatan pekarangan untuk TOGA dan warung hidup. Penanaman TOGA tiap keluarga, Kawasan Rumah Pangan Lestari (KRPL) dengan bibit sayur dari Dinas Pertanian Kota Batu.</p></div></div>
+            <div class="program-item"><span class="prog-num">02</span><div><h4>Cipta Menu &amp; Ketahanan Pangan</h4><p>Pelatihan dan Lomba Cipta Menu. Mengikuti Lomba Cipta Menu berbahan dasar ikan tingkat Kota Batu. Menggalakkan Kawasan Rumah Pangan Lestari.</p></div></div>
+            <div class="program-item"><span class="prog-num">03</span><div><h4>Perumahan &amp; Pekarangan Produktif</h4><p>Penyuluhan rumah sehat dan layak huni. Pemanfaatan pekarangan untuk peternakan guna menambah gizi keluarga dan pendapatan ekonomi. Bekerja sama dengan Dinas Pertanian Kota Batu.</p></div></div>
+            <div class="program-item"><span class="prog-num">04</span><div><h4>Sandang &amp; Batik</h4><p>Penyuluhan fungsi dan cara berpakaian sesuai kepribadian dan norma. Penyuluhan produk dalam negeri. Pelatihan membuat baju rajutan dan pelatihan membatik tulis bersama Batik Anjani.</p></div></div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- ===== PAGE: POKJA 4 ===== -->
+    <div id="page-pokja4" class="page">
+      <div class="inner-page-wrap">
+        <div class="inner-page-header">
+          <button class="btn-back" onclick="showPage('beranda')">← Kembali</button>
+          <h1>Pokja IV</h1>
+          <p>Kesehatan, Kelestarian Lingkungan Hidup &amp; Perencanaan Sehat</p>
+        </div>
+        <div class="pokja-detail">
+          <div class="pokja-desc-card">
+            <h2>Tentang Pokja IV</h2>
+            <p>Pokja IV bertanggung jawab pada peningkatan derajat kesehatan keluarga melalui Posyandu ILP yang melayani semua siklus hidup: ibu hamil, balita, usia sekolah, remaja, usia produktif, hingga lansia. Fokus utama: penurunan angka stunting.</p>
+          </div>
+          <div class="program-list-grid">
+            <div class="program-item"><span class="prog-num">01</span><div><h4>Posyandu ILP (Integrasi Layanan Primer)</h4><p>Posyandu ILP di semua Posyandu Desa Bulukerto melayani seluruh siklus hidup: ibu hamil, balita, remaja, usia produktif, dan lansia. PMT dan susu untuk balita stunting.</p></div></div>
+            <div class="program-item"><span class="prog-num">02</span><div><h4>Pencegahan &amp; Penanganan Stunting</h4><p>Pemberian PMT dan susu bagi balita stunting. Kunjungan rumah, penyuluhan gizi ibu hamil, dan kelas ibu hamil minimal 4x selama kehamilan bekerja sama dengan Puskesmas.</p></div></div>
+            <div class="program-item"><span class="prog-num">03</span><div><h4>KB &amp; Kesehatan Reproduksi</h4><p>Safari KB bekerja sama dengan Puskesmas Bumiaji dan Kantor Pemberdayaan Masyarakat. Test Pap Smear bekerja sama dengan PKK Kota Batu untuk anggota PKK se-Desa Bulukerto.</p></div></div>
+            <div class="program-item"><span class="prog-num">04</span><div><h4>Posyandu Remaja &amp; Lansia</h4><p>Pertemuan rutin kader Posyandu dengan Puskesmas dan PLKB. Senam lansia 2x seminggu. Pemeriksaan kesehatan remaja dan pemberian tablet penambah darah.</p></div></div>
+            <div class="program-item"><span class="prog-num">05</span><div><h4>PHBS &amp; Kesadaran Hidup Sehat</h4><p>Peningkatan peran serta masyarakat dalam pengelolaan Posyandu. Kaderisasi Kesehatan Lingkungan oleh Pokja IV PKK Kota Batu. Swadaya masyarakat dalam pengelolaan Posyandu.</p></div></div>
+            <div class="program-item"><span class="prog-num">06</span><div><h4>Kelestarian Lingkungan Hidup</h4><p>Penyuluhan pelestarian lingkungan tiap keluarga melalui Dasa Wisma. Mensukseskan program penanaman pohon oleh Kantor Lingkungan Hidup Kota Batu.</p></div></div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- ===== PAGE: LAPORAN TAHUNAN ===== -->
+    <div id="page-laporan" class="page">
+      <div class="inner-page-wrap">
+        <div class="inner-page-header">
+          <button class="btn-back" onclick="showPage('beranda')">← Kembali</button>
+          <h1>Laporan Tahunan 2025</h1>
+          <p>Laporan 10 Program Pokok PKK Desa Bulukerto · Januari – Desember 2025</p>
+        </div>
+
+        <!-- TAB NAVIGATION -->
+        <div class="laporan-tabs">
+          <button class="lap-tab active" onclick="switchLapTab(this,'lap-penghantar')">Kata Pengantar</button>
+          <button class="lap-tab" onclick="switchLapTab(this,'lap-bab1')">BAB I</button>
+          <button class="lap-tab" onclick="switchLapTab(this,'lap-bab2')">BAB II</button>
+          <button class="lap-tab" onclick="switchLapTab(this,'lap-bab3')">BAB III</button>
+          <button class="lap-tab" onclick="switchLapTab(this,'lap-bab4')">BAB IV</button>
+          <button class="lap-tab" onclick="switchLapTab(this,'lap-bab5')">BAB V</button>
+          <button class="lap-tab" onclick="switchLapTab(this,'lap-bab6')">BAB VI &amp; VII</button>
+        </div>
+
+        <!-- TAB: KATA PENGANTAR -->
+        <div id="lap-penghantar" class="lap-content active">
+          <div class="lap-section">
+            <h2>Kata Pengantar</h2>
+            <div class="lap-text">
+              <p>Dengan memanjatkan puji syukur kehadirat Tuhan Yang Maha Esa, yang telah memberikan perlindungan dan bimbingan, sehingga kami dapat menyusun Buku Laporan 10 Program Pokok PKK Desa Bulukerto Tahun 2025.</p>
+              <p>Penyusunan buku laporan tahunan ini dimaksudkan untuk menyampaikan hasil pelaksanaan program TP PKK Desa Bulukerto selama bulan <strong>Januari – Desember 2025</strong> kepada Tim Penggerak PKK Kecamatan Bumiaji. Laporan 10 Program Pokok PKK ini juga dimaksudkan untuk mengetahui dan memahami keadaan serta perkembangan kegiatan TP PKK di Desa Bulukerto dalam rangka mewujudkan keluarga sejahtera.</p>
+              <p>Kami menyadari bahwa laporan 10 Program Pokok PKK ini belum sempurna sesuai dengan apa yang diharapkan, oleh karena itu kritik dan saran sangat kami harapkan guna perbaikan dan penyempurnaan Laporan 10 Program Pokok PKK di masa yang akan datang.</p>
+              <p>Semoga Buku Laporan 10 Program Pokok PKK ini dapat bermanfaat.</p>
+            </div>
+            <div class="lap-ttd">
+              <p>Bulukerto, 15 Desember 2025</p>
+              <p>Tim Penggerak PKK Desa Bulukerto</p>
+              <p><strong>KETUA</strong></p>
+              <br><br>
+              <p><strong><u>SITI ANISATUL KHOIRIYAH, S.Sos</u></strong></p>
+            </div>
+          </div>
+        </div>
+
+        <!-- TAB: BAB I -->
+        <div id="lap-bab1" class="lap-content">
+          <div class="lap-section">
+            <h2>BAB I – Pendahuluan</h2>
+
+            <h3>1. Dasar Pembuatan Laporan</h3>
+            <div class="lap-text">
+              <p>Pemberdayaan dan Kesejahteraan Keluarga (PKK) adalah organisasi kemasyarakatan yang digerakkan dengan tujuan untuk memberdayakan keluarga dalam mencapai kesejahteraan keluarga. Peranan wanita dalam pembangunan berkembang selaras dengan perkembangan dan peranannya dalam mewujudkan dan mengembangkan keluarga yang sehat dan sejahtera.</p>
+              <p>Ruang lingkup pelaksanaan program PKK yang dilaksanakan oleh Tim Penggerak PKK Desa Bulukerto meliputi <strong>4 Dukuh</strong> yaitu Dukuh Gintung, Dukuh Buludendeng, Dukuh Keliran dan Dukuh Cangar yang terdiri dari <strong>4 RW dan 26 RT</strong>.</p>
+              <p>Laporan ini disusun berdasarkan hasil Rakernas X PKK Tahun 2025 sebagai Laporan Kegiatan Tahunan PKK.</p>
+            </div>
+
+            <h3>2. Maksud dan Tujuan</h3>
+            <div class="lap-text">
+              <p><strong>Maksud:</strong> Laporan tahunan ini merupakan rekapitulasi kegiatan dari 4 Dukuh pada tahun 2025 sebagai bahan evaluasi kegiatan yang telah dilaksanakan.</p>
+              <p><strong>Tujuan Umum:</strong></p>
+              <ul class="lap-list">
+                <li>Menghimpun hasil pelaksanaan kegiatan TP PKK Desa Bulukerto selama tahun 2025.</li>
+                <li>Menyiapkan data kegiatan PKK untuk bahan evaluasi sebagai pertimbangan pelaksanaan di masa mendatang.</li>
+              </ul>
+              <p><strong>Tujuan Khusus:</strong></p>
+              <ul class="lap-list">
+                <li>Menyampaikan hasil kegiatan TP PKK Desa Bulukerto tahun 2025 kepada Ketua TP PKK Provinsi Jawa Timur.</li>
+                <li>Mendorong tumbuh dan berkembangnya kelompok-kelompok PKK sampai kelompok Dasa Wisma.</li>
+              </ul>
+            </div>
+
+            <h3>3. Jangka Waktu Pelaporan</h3>
+            <div class="lap-text">
+              <p>Laporan tahunan pelaksanaan program kerja TP PKK Desa Bulukerto tahun 2025, mencakup:</p>
+              <ul class="lap-list">
+                <li>Data Kegiatan PKK Bidang Umum</li>
+                <li>Data Kegiatan Pokja I</li>
+                <li>Data Kegiatan Pokja II</li>
+                <li>Data Kegiatan Pokja III</li>
+                <li>Data Kegiatan Pokja IV</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+
+        <!-- TAB: BAB II -->
+        <div id="lap-bab2" class="lap-content">
+          <div class="lap-section">
+            <h2>BAB II – Pelaksanaan Program dan Kegiatan</h2>
+
+            <h3>1. Sekretariat</h3>
+            <div class="lap-text">
+              <p>Sekretariat PKK Desa Bulukerto tahun 2025 melaksanakan:</p>
+              <ul class="lap-list">
+                <li>Pemantapan pembinaan kuantitas dan kualitas kelembagaan PKK dan Dasa Wisma</li>
+                <li>Peningkatan informasi, komunikasi dan media masa dalam membudayakan gerakan PKK</li>
+                <li>Sosialisasi Keputusan Mendagri Nomor 53 Tahun 2000 dan Pedoman Umum Gerakan PKK</li>
+                <li>Rakernas PKK ke-X Tahun 2025</li>
+              </ul>
+              <div class="lap-info-grid">
+                <div class="lap-info-card"><span class="lap-info-num">35</span><span>Surat Masuk</span></div>
+                <div class="lap-info-card"><span class="lap-info-num">50</span><span>Surat Keluar</span></div>
+                <div class="lap-info-card"><span class="lap-info-num">1</span><span>Surat Keputusan</span></div>
+                <div class="lap-info-card"><span class="lap-info-num">4</span><span>Dukuh Binaan</span></div>
+              </div>
+              <p><strong>Kegiatan Ketua PKK:</strong> Pertemuan rutin PKK Desa setiap tanggal 5 tiap bulan, menghadiri pertemuan TP PKK Kecamatan setiap bulan, pembinaan ke dusun-dusun, pembenahan administrasi PKK dari Desa hingga Dasa Wisma.</p>
+              <p><strong>Kegiatan Sekretaris:</strong> Penyelenggaraan administrasi PKK, koordinasi Pokja-Pokja, penyempurnaan papan data PKK Desa Bulukerto, humas dan dokumentasi kegiatan dalam album foto perkegiatan.</p>
+            </div>
+
+            <h3>2. Keuangan</h3>
+            <div class="lap-text">
+              <p>Sumber dana yang menunjang kegiatan TP PKK Desa Bulukerto berasal dari <strong>ADD (Alokasi Dana Desa), DD (Dana Desa), BHP Desa Bulukerto Tahun 2025, dan swadaya masyarakat</strong>.</p>
+              <p>Bendahara bertanggung jawab dalam penyelenggaraan keuangan, koordinasi dengan Sekretaris dan Pokja I s/d IV, serta mempertanggungjawabkan penggunaan keuangan kepada Ketua TP PKK Desa Bulukerto.</p>
+            </div>
+
+            <h3>3. Kegiatan Pokja-Pokja</h3>
+            <div class="lap-pokja-summary">
+              <div class="lap-pokja-card" onclick="showPage('pokja1')">
+                <div class="lap-pokja-num">I</div>
+                <h4>Pokja I</h4>
+                <p>Keagamaan, PAREDI, Penyuluhan Narkoba, Gotong Royong, Rukun Kematian, Arisan, Lansia, Remaja, Sosial</p>
+                <span class="lap-pokja-link">Lihat Detail →</span>
+              </div>
+              <div class="lap-pokja-card" onclick="showPage('pokja2')">
+                <div class="lap-pokja-num">II</div>
+                <h4>Pokja II</h4>
+                <p>Pendidikan &amp; Keterampilan, Batik Tulis, Perpustakaan, BKB, SOTH, PAUD, UP2K, Kampung DILAN, Koperasi</p>
+                <span class="lap-pokja-link">Lihat Detail →</span>
+              </div>
+              <div class="lap-pokja-card" onclick="showPage('pokja3')">
+                <div class="lap-pokja-num">III</div>
+                <h4>Pokja III</h4>
+                <p>TOGA, KRPL, Cipta Menu, Lomba Ikan, Rumah Sehat, Peternakan Pekarangan, Batik Tulis, Rajutan</p>
+                <span class="lap-pokja-link">Lihat Detail →</span>
+              </div>
+              <div class="lap-pokja-card" onclick="showPage('pokja4')">
+                <div class="lap-pokja-num">IV</div>
+                <h4>Pokja IV</h4>
+                <p>Posyandu ILP, Stunting, PMT, KB, Pap Smear, Posyandu Remaja &amp; Lansia, Lingkungan Hidup</p>
+                <span class="lap-pokja-link">Lihat Detail →</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- TAB: BAB III -->
+        <div id="lap-bab3" class="lap-content">
+          <div class="lap-section">
+            <h2>BAB III – Instansi / Lembaga yang Terlibat</h2>
+            <div class="instansi-grid">
+              <div class="instansi-card">
+                <div class="instansi-icon">🏛️</div>
+                <h4>Pemerintahan Desa Bulukerto</h4>
+                <p>Penganggaran dan program PKK. Anggaran dari APBDesa dan APBD Kota.</p>
+              </div>
+              <div class="instansi-card">
+                <div class="instansi-icon">🏥</div>
+                <h4>Dinas Kesehatan</h4>
+                <p>Bidang Kesehatan, peningkatan dan pencegahan angka stunting.</p>
+              </div>
+              <div class="instansi-card">
+                <div class="instansi-icon">👩‍👧</div>
+                <h4>DP3APPKB</h4>
+                <p>Pemberdayaan perempuan, forum anak, dan penanganan KB.</p>
+              </div>
+              <div class="instansi-card">
+                <div class="instansi-icon">🕌</div>
+                <h4>Kementrian Agama</h4>
+                <p>Penyuluhan remaja (perkawinan anak), calon pengantin, dan pelatihan pemulasaran jenazah.</p>
+              </div>
+              <div class="instansi-card">
+                <div class="instansi-icon">📋</div>
+                <h4>Dinas Dukcapil</h4>
+                <p>Program administrasi kependudukan: mobiling ke Desa dan pembuatan IKD.</p>
+              </div>
+              <div class="instansi-card">
+                <div class="instansi-icon">❤️</div>
+                <h4>Dinas Sosial</h4>
+                <p>Program Posyandu Disabilitas.</p>
+              </div>
+              <div class="instansi-card">
+                <div class="instansi-icon">🎨</div>
+                <h4>Batik Anjani</h4>
+                <p>Narasumber kegiatan Pelatihan Batik Tulis PKK Desa Bulukerto.</p>
+              </div>
+              <div class="instansi-card">
+                <div class="instansi-icon">📚</div>
+                <h4>Dinas Perpustakaan &amp; Kearsipan</h4>
+                <p>Membantu pengadaan 1.000 buku untuk Taman Bacaan PKK Desa Bulukerto.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- TAB: BAB IV -->
+        <div id="lap-bab4" class="lap-content">
+          <div class="lap-section">
+            <h2>BAB IV – Jumlah dan Sasaran Kegiatan</h2>
+
+            <h3>1. Target Program dan Kegiatan</h3>
+            <div class="lap-text">
+              <ul class="lap-list">
+                <li><strong>Mental Spiritual:</strong> Sikap dan perilaku sebagai insan hamba Tuhan, anggota masyarakat dan warga negara yang dinamis serta bermanfaat, berdasarkan Pancasila dan UUD 1945.</li>
+                <li><strong>Fisik Materil:</strong> Pangan, sandang, papan, kesehatan, kesempatan kerja yang layak serta lingkungan hidup yang sehat dan lestari melalui peningkatan pendidikan, pengetahuan dan keterampilan.</li>
+              </ul>
+            </div>
+
+            <h3>2. Capaian Program dan Kegiatan</h3>
+            <div class="capaian-wrap">
+              <div class="capaian-chart">
+                <div class="capaian-bar" style="--pct:95"></div>
+                <span class="capaian-pct">95%</span>
+              </div>
+              <div class="lap-text">
+                <p>Pada Tahun 2025, capaian program dan kegiatannya adalah <strong>95%</strong> dari seluruh kegiatan yang telah diprogramkan. Hanya beberapa program yang belum dapat diserap karena kegiatan tersebut terintegrasi dengan kegiatan di tingkat Kota yang tidak diselenggarakan pada tahun ini.</p>
+              </div>
+            </div>
+
+            <h3>3. Manfaat Program dan Kegiatan</h3>
+            <div class="lap-text">
+              <ul class="lap-list">
+                <li>Membentuk keluarga yang sejahtera</li>
+                <li>Memberikan pendidikan dan keterampilan bagi keluarga, terutama pengetahuan mengelola pendapatan agar hemat dan memiliki masa depan cerah</li>
+                <li>Pencegahan dan penanganan angka stunting bagi balita stunting</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+
+        <!-- TAB: BAB V -->
+        <div id="lap-bab5" class="lap-content">
+          <div class="lap-section">
+            <h2>BAB V – Pembiayaan &amp; Anggaran Kegiatan</h2>
+            <p style="margin-bottom:16px;color:var(--grey-mid);font-size:0.87rem;">Rincian dan Kegunaan APBDesa Tahun 2025</p>
+            <div class="table-wrap">
+              <table class="anggaran-table">
+                <thead>
+                  <tr>
+                    <th>No.</th>
+                    <th>Program</th>
+                    <th>Kegiatan</th>
+                    <th>Anggaran (Rp)</th>
+                    <th>Realisasi (Rp)</th>
+                    <th>Sumber</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr><td>1</td><td>Pembinaan PKK</td><td>Insentif TP PKK (Jan–Des 2025)</td><td>141.000.000</td><td>141.000.000</td><td><span class="badge-add">ADD</span></td></tr>
+                  <tr><td>2</td><td>Pembinaan PKK</td><td>Insentif Dasawisma (Jan–Des 2025)</td><td>96.000.000</td><td>96.000.000</td><td><span class="badge-add">ADD</span></td></tr>
+                  <tr><td>3</td><td>Pembinaan PKK</td><td>Insentif PPKBD dan Sub PPKBD (Jan–Des 2025)</td><td>18.300.000</td><td>18.300.000</td><td><span class="badge-add">ADD</span></td></tr>
+                  <tr><td>4</td><td>Pembinaan PKK</td><td>Pengadaan ATK PKK</td><td>4.095.000</td><td>4.095.000</td><td><span class="badge-add">ADD</span></td></tr>
+                  <tr><td>5</td><td>Pembinaan PKK</td><td>Pengadaan Buku Administrasi PKK</td><td>6.250.000</td><td>6.250.000</td><td><span class="badge-add">ADD</span></td></tr>
+                  <tr><td>6</td><td>Operasional Kader Kesehatan</td><td>Insentif Kader Kesehatan (Jan–Des 2025)</td><td>94.000.000</td><td>94.000.000</td><td><span class="badge-dd">DD</span></td></tr>
+                  <tr><td>7</td><td>Pembinaan PKK</td><td>Rapat Pengurus Inti</td><td>4.150.000</td><td>4.150.000</td><td><span class="badge-add">ADD</span></td></tr>
+                  <tr><td>8</td><td>Pembinaan PKK</td><td>Pertemuan Pokja 1 se-Kecamatan Bumiaji</td><td>3.300.000</td><td>3.300.000</td><td><span class="badge-add">ADD</span></td></tr>
+                  <tr><td>9</td><td>Pembinaan PKK</td><td>Pertemuan Pokja 2 se-Kecamatan Bumiaji</td><td>3.799.000</td><td>3.799.000</td><td><span class="badge-add">ADD</span></td></tr>
+                  <tr><td>10</td><td>Pembinaan PKK</td><td>Pertemuan Pokja 3 se-Kecamatan Bumiaji</td><td>3.300.000</td><td>3.300.000</td><td><span class="badge-add">ADD</span></td></tr>
+                  <tr><td>11</td><td>Pembinaan PKK</td><td>Pertemuan Pokja 4 se-Kecamatan Bumiaji</td><td>5.550.000</td><td>5.550.000</td><td><span class="badge-add">ADD</span></td></tr>
+                  <tr><td>12</td><td>Pembinaan PKK</td><td>Pertemuan Kader Kesehatan se-Desa Bulukerto</td><td>12.207.000</td><td>12.207.000</td><td><span class="badge-add">ADD</span></td></tr>
+                  <tr><td>13</td><td>PAUD</td><td>Pertemuan Yayasan Eka Mandiri</td><td>2.800.000</td><td>2.800.000</td><td><span class="badge-add">ADD</span></td></tr>
+                  <tr><td>14</td><td>Pembinaan Kader Tribina</td><td>Pertemuan Kader Tribina</td><td>4.400.000</td><td>4.400.000</td><td><span class="badge-add">ADD</span></td></tr>
+                  <tr><td>15</td><td>Pembinaan PPKBD</td><td>Pertemuan PPKBD dan Sub PPKBD</td><td>2.750.000</td><td>2.750.000</td><td><span class="badge-add">ADD</span></td></tr>
+                  <tr><td>16</td><td>Pembinaan PKK</td><td>Pembinaan Dasawisma</td><td>2.700.000</td><td>2.700.000</td><td><span class="badge-add">ADD</span></td></tr>
+                  <tr><td>17</td><td>Pembinaan PKK</td><td>Pencanangan HKG</td><td>2.900.000</td><td>2.900.000</td><td><span class="badge-add">ADD</span></td></tr>
+                  <tr><td>18</td><td>Pelatihan &amp; Pemberdayaan Perempuan</td><td>Pelatihan Batik Tulis dan Pengadaan Sentra Batik Tulis</td><td>91.941.000</td><td>91.941.000</td><td><span class="badge-dd">DD</span></td></tr>
+                  <tr><td>19</td><td>Pelatihan &amp; Pemberdayaan Perempuan</td><td>Pembinaan Forum Anak dan PIK Remaja</td><td>5.850.000</td><td>5.850.000</td><td><span class="badge-add">ADD</span></td></tr>
+                  <tr><td>20</td><td>Operasional Posyandu</td><td>PMT Posyandu Remaja</td><td>38.875.000</td><td>38.875.000</td><td><span class="badge-add">ADD</span></td></tr>
+                  <tr><td>21</td><td>Operasional Posyandu</td><td>PMT Posyandu Balita dan Lansia</td><td>109.275.000</td><td>109.275.000</td><td><span class="badge-add">ADD</span></td></tr>
+                  <tr><td>22</td><td>Operasional Posyandu</td><td>Konsumsi Kelas Ibu Hamil</td><td>5.400.000</td><td>5.400.000</td><td><span class="badge-dd">DD</span></td></tr>
+                  <tr><td>23</td><td>Bina Keluarga Balita</td><td>SOTH (Sekolah Orang Tua Hebat)</td><td>12.830.000</td><td>12.830.000</td><td><span class="badge-dd">DD</span></td></tr>
+                  <tr><td>24</td><td>Bina Keluarga Lansia</td><td>Selantang</td><td>13.330.000</td><td>13.330.000</td><td><span class="badge-dd">DD</span></td></tr>
+                  <tr><td>25</td><td>Operasional Posyandu</td><td>Pembinaan Posyandu ILP</td><td>950.000</td><td>950.000</td><td><span class="badge-add">ADD</span></td></tr>
+                </tbody>
+                <tfoot>
+                  <tr>
+                    <td colspan="3"><strong>TOTAL</strong></td>
+                    <td><strong>Rp 449.189.000</strong></td>
+                    <td><strong>Rp 449.189.000</strong></td>
+                    <td><span class="badge-full">100%</span></td>
+                  </tr>
+                </tfoot>
+              </table>
+            </div>
+          </div>
+        </div>
+
+        <!-- TAB: BAB VI & VII -->
+        <div id="lap-bab6" class="lap-content">
+          <div class="lap-section">
+            <h2>BAB VI – Kesimpulan</h2>
+            <div class="lap-text">
+              <p>Kegiatan-kegiatan Pokja I s/d IV telah berjalan baik dan lancar. Kelancaran tersebut tidak terlepas dari partisipasi masyarakat dan kerja sama yang baik antara Tim Penggerak PKK Kota, Kecamatan, Desa dengan Dinas/Instansi terkait, maupun kerja sama yang baik antar pengurus PKK sendiri dan kelompok Dasa Wisma.</p>
+              <p>Dalam situasi krisis baik ekonomi maupun moral, kegiatan PKK yang sangat dibutuhkan masyarakat adalah pembinaan mental dan kegiatan-kegiatan yang menunjang ekonomi produktif.</p>
+              <p>Dengan makin banyaknya kegiatan yang dilakukan oleh PKK Kota Batu melalui kursus-kursus keterampilan serta pemberian bantuan peralatan untuk usaha kecil kepada Desa, akan memberikan stimulan kepada masyarakat kecil.</p>
+              <p><strong>TP PKK Desa Bulukerto secara maksimal ikut serta membantu pembangunan baik fisik maupun spiritual guna memajukan wilayah Desa Bulukerto.</strong></p>
+            </div>
+
+            <h2 style="margin-top:2rem;">BAB VII – Penutup</h2>
+            <div class="lap-text">
+              <p>Dengan mengucapkan syukur kepada Tuhan Yang Maha Esa sehingga penyusunan Laporan 10 Program Pokok PKK Desa Bulukerto Kecamatan Bumiaji Kota Batu dapat terselesaikan.</p>
+              <p>Guna mewujudkan tujuan PKK, Tim Penggerak PKK Desa Bulukerto telah melaksanakan tugas merencanakan dan membina pelaksanaan program-program kerja PKK, serta mengkoordinasi gerakan masyarakat dari bawah dalam pelaksanaan program PKK. Secara fungsional TP PKK Desa Bulukerto melaksanakan program kerja PKK, menghimpun, menggerakkan dan membina potensi masyarakat, khususnya keluarga, guna terlaksananya 10 Program Pokok PKK.</p>
+              <p>Mudah-mudahan laporan kegiatan ini dapat bermanfaat bagi seluruh warga Desa Bulukerto dan pembaca khususnya. Kami berharap sumbang saran agar kegiatan ini lebih sempurna di kegiatan berikutnya.</p>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+    <!-- END PAGE: LAPORAN TAHUNAN -->
+
+    <!-- ===== PAGE: GALERI ===== -->
+    <div id="page-galeri" class="page">
+      <div class="inner-page-wrap">
+        <div class="inner-page-header">
+          <button class="btn-back" onclick="showPage('beranda')">← Kembali</button>
+          <h1>Galeri Kegiatan</h1>
+          <!-- ADMIN ONLY UPLOAD BUTTON -->
+          <!-- Tombol ini hanya tampil untuk role admin, disembunyikan untuk anggota/tamu -->
+          <button class="btn-admin-add" id="btn-upload-foto-galeri" style="display:none;" onclick="openGalleryUpload()">
+            <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="16 16 12 12 8 16"></polyline><line x1="12" y1="12" x2="12" y2="21"></line><path d="M20.39 18.39A5 5 0 0 0 18 9h-1.26A8 8 0 1 0 3 16.3"></path></svg>
+            Upload Foto
+          </button>
+        </div>
+        <div id="gallery-full-grid" class="gallery-grid gallery-full">
+          <!-- Injected by JS -->
+        </div>
+      </div>
+    </div>
+
+    <!-- ===== PAGE: KONTAK ===== -->
+    <div id="page-kontak" class="page">
+      <div class="inner-page-wrap">
+        <div class="inner-page-header">
+          <button class="btn-back" onclick="showPage('beranda')">← Kembali</button>
+          <h1>Hubungi Kami</h1>
+        </div>
+        <div class="kontak-grid">
+          <div class="kontak-info">
+            <h2>Informasi Kontak</h2>
+            <div class="kontak-item">
+              <div class="kontak-icon">📍</div>
+              <div>
+                <strong>Alamat</strong>
+                <p>Balai Desa Bulukerto, Kecamatan Bumiaji, Kota Batu, Jawa Timur 65336</p>
+              </div>
+            </div>
+            <div class="kontak-item">
+              <div class="kontak-icon">📞</div>
+              <div>
+                <strong>Telepon</strong>
+                <p>0813-2732-6063</p>
+              </div>
+            </div>
+            <div class="kontak-item">
+              <div class="kontak-icon">📧</div>
+              <div>
+                <strong>Email</strong>
+                <p>pkk.bulukerto@gmail.com</p>
+              </div>
+            </div>
+            <div class="kontak-item">
+              <div class="kontak-icon">🕐</div>
+              <div>
+                <strong>Jam Operasional</strong>
+                <p>Senin – Jumat: 08.00 – 16.00 WIB</p>
+              </div>
+            </div>
+          </div>
+          <div class="kontak-form-wrap">
+            <h2>Kirim Pesan</h2>
+            <form class="kontak-form" onsubmit="submitKontak(event)">
+              <div class="form-group">
+                <label>Nama Lengkap</label>
+                <input type="text" placeholder="Masukkan nama Anda" required />
+              </div>
+              <div class="form-group">
+                <label>Email</label>
+                <input type="email" placeholder="email@contoh.com" required />
+              </div>
+              <div class="form-group">
+                <label>Pesan</label>
+                <textarea rows="5" placeholder="Tulis pesan Anda..."></textarea>
+              </div>
+              <button type="submit" class="btn-submit">Kirim Pesan</button>
+            </form>
+          </div>
+        </div>
+      </div>
+    </div>
+
+  </main>
+
+  <!-- =====================================================
+       FOOTER
+       ===================================================== -->
+  <footer id="main-footer">
+    <div class="footer-inner">
+      <div class="footer-grid">
+        <div class="footer-col">
+          <div class="footer-logo">
+            <span class="footer-logo-text">PKK Desa Bulukerto</span>
+            <span class="footer-logo-sub">Kec. Bumiaji · Kota Batu</span>
+          </div>
+          <p>Portal resmi Pemberdayaan Kesejahteraan Keluarga Desa Bulukerto. Mewujudkan keluarga sehat, cerdas, dan sejahtera.</p>
+        </div>
+        <div class="footer-col">
+          <h4>Program Kerja</h4>
+          <ul>
+            <li><a href="#" onclick="showPage('pokja1')">Pokja I – Ideologi & Gotong Royong</a></li>
+            <li><a href="#" onclick="showPage('pokja2')">Pokja II – Pendidikan & Keterampilan</a></li>
+            <li><a href="#" onclick="showPage('pokja3')">Pokja III – Pangan & Sandang</a></li>
+            <li><a href="#" onclick="showPage('pokja4')">Pokja IV – Kesehatan</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Profil PKK</h4>
+          <ul>
+            <li><a href="#" onclick="showPage('struktur')">Struktur Organisasi</a></li>
+            <li><a href="#" onclick="showPage('visimisi')">Visi & Misi</a></li>
+            <li><a href="#" onclick="showPage('tupoksi')">Tupoksi KIM</a></li>
+            <li><a href="#" onclick="showPage('aktivitas')">Aktivitas KIM</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Kontak</h4>
+          <p>Balai Desa Bulukerto<br>Kec. Bumiaji, Kota Batu</p>
+          <p>📞 0813-2732-6063</p>
+          <p>✉ pkk.bulukerto@gmail.com</p>
+          <div class="footer-socials">
+            <a href="https://facebook.com" target="_blank" class="footer-social-btn facebook">
+              <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="white"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"></path></svg>
+            </a>
+            <a href="https://wa.me/6281327326063" target="_blank" class="footer-social-btn whatsapp">
+              <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="white"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"></path></svg>
+            </a>
+          </div>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>© 2026 PKK Desa Bulukerto. Seluruh hak cipta dilindungi.</p>
+        <p>Dibuat dengan ❤️ untuk masyarakat Desa Bulukerto</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- =====================================================
+       MODALS
+       ===================================================== -->
+
+  <!-- LOGIN MODAL -->
+  <div id="login-modal" class="modal-overlay" style="display:none;">
+    <div class="modal-box">
+      <button class="modal-close" onclick="closeModal('login-modal')">✕</button>
+      <div class="modal-header">
+        <div class="modal-icon">🔐</div>
+        <h2>Masuk ke Akun</h2>
+        <p>Portal PKK Desa Bulukerto</p>
+      </div>
+      <form id="login-form" onsubmit="handleLogin(event)">
+        <div class="form-group">
+          <label>Username / Email</label>
+          <input type="text" id="login-username" placeholder="Masukkan username atau email" required />
+        </div>
+        <div class="form-group">
+          <label>Password</label>
+          <div class="input-password-wrap">
+            <input type="password" id="login-password" placeholder="Masukkan password" required />
+            <button type="button" class="toggle-pw" onclick="togglePassword('login-password')">👁</button>
+          </div>
+        </div>
+        <div id="login-error" class="form-error" style="display:none;"></div>
+        <button type="submit" class="btn-submit">Masuk</button>
+      </form>
+      <div class="modal-footer-link">
+        Belum punya akun? <a href="#" onclick="switchModal('login-modal','register-modal')">Daftar Sekarang</a>
+      </div>
+      <div class="demo-accounts">
+        <p>Akun Demo:</p>
+        <div class="demo-btns">
+          <button class="demo-btn" onclick="fillLogin('admin','admin123')">👑 Admin</button>
+          <button class="demo-btn" onclick="fillLogin('anggota','anggota123')">👤 Anggota</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- REGISTER MODAL -->
+  <div id="register-modal" class="modal-overlay" style="display:none;">
+    <div class="modal-box">
+      <button class="modal-close" onclick="closeModal('register-modal')">✕</button>
+      <div class="modal-header">
+        <div class="modal-icon">📝</div>
+        <h2>Daftar Akun Baru</h2>
+        <p>Bergabung sebagai Anggota PKK</p>
+      </div>
+      <form id="register-form" onsubmit="handleRegister(event)">
+        <div class="form-group">
+          <label>Nama Lengkap</label>
+          <input type="text" id="reg-name" placeholder="Nama lengkap sesuai KTP" required />
+        </div>
+        <div class="form-group">
+          <label>Username</label>
+          <input type="text" id="reg-username" placeholder="Username unik Anda" required />
+        </div>
+        <div class="form-group">
+          <label>Email</label>
+          <input type="email" id="reg-email" placeholder="email@contoh.com" required />
+        </div>
+        <div class="form-group">
+          <label>Password</label>
+          <input type="password" id="reg-password" placeholder="Minimal 8 karakter" required minlength="8" />
+        </div>
+        <div id="register-error" class="form-error" style="display:none;"></div>
+        <div id="register-success" class="form-success" style="display:none;"></div>
+        <button type="submit" class="btn-submit">Daftar</button>
+      </form>
+      <div class="modal-footer-link">
+        Sudah punya akun? <a href="#" onclick="switchModal('register-modal','login-modal')">Masuk di sini</a>
+      </div>
+    </div>
+  </div>
+
+  <!-- NEWS FORM MODAL (ADMIN ONLY) -->
+  <!-- 
+    ADMIN ONLY MODAL - FORM TAMBAH/EDIT BERITA
+    Modal ini HANYA dapat diakses dan ditampilkan oleh pengguna dengan role === 'admin'.
+    Semua tombol yang memicu openNewsForm() sudah dilindungi dengan pengecekan role di JavaScript.
+  -->
+  <div id="news-form-modal" class="modal-overlay" style="display:none;">
+    <div class="modal-box modal-wide">
+      <button class="modal-close" onclick="closeModal('news-form-modal')">✕</button>
+      <div class="modal-header">
+        <div class="modal-icon">📰</div>
+        <h2 id="news-form-title">Tambah Berita Baru</h2>
+        <p>Form ini hanya bisa diakses oleh Admin</p>
+      </div>
+      <form id="news-form" onsubmit="handleNewsSubmit(event)">
+        <input type="hidden" id="news-edit-id" value="" />
+        <div class="form-group">
+          <label>Judul Berita</label>
+          <input type="text" id="news-title" placeholder="Masukkan judul berita" required />
+        </div>
+        <div class="form-group">
+          <label>Kategori</label>
+          <select id="news-category">
+            <option value="Kegiatan">Kegiatan</option>
+            <option value="Kesehatan">Kesehatan</option>
+            <option value="Pendidikan">Pendidikan</option>
+            <option value="Pangan">Pangan</option>
+            <option value="Pengumuman">Pengumuman</option>
+          </select>
+        </div>
+        <div class="form-group">
+          <label>Cuplikan / Ringkasan</label>
+          <textarea id="news-excerpt" rows="3" placeholder="Ringkasan singkat berita (1-2 kalimat)..." required></textarea>
+        </div>
+        <div class="form-group">
+          <label>Isi Berita Lengkap</label>
+          <textarea id="news-content" rows="6" placeholder="Tulis isi berita lengkap di sini..." required></textarea>
+        </div>
+        <!-- 
+          ADMIN ONLY FEATURE - UPLOAD FOTO BERITA
+          Input file gambar ini HANYA tersedia di form Admin.
+          Pengguna dengan role anggota atau tamu tidak akan pernah melihat form ini.
+        -->
+        <div class="form-group">
+          <label>Foto Berita (Upload Gambar)</label>
+          <div class="file-upload-area" id="file-upload-area" onclick="document.getElementById('news-image').click()">
+            <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="#004080" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="16 16 12 12 8 16"></polyline><line x1="12" y1="12" x2="12" y2="21"></line><path d="M20.39 18.39A5 5 0 0 0 18 9h-1.26A8 8 0 1 0 3 16.3"></path></svg>
+            <p>Klik untuk pilih gambar atau drag & drop di sini</p>
+            <span>PNG, JPG, WEBP (maks. 5MB)</span>
+          </div>
+          <input type="file" id="news-image" accept="image/*" style="display:none;" onchange="previewNewsImage(event)" />
+          <img id="news-image-preview" src="" alt="Preview" style="display:none; max-width:100%; border-radius:8px; margin-top:8px;" />
+        </div>
+        <div class="form-actions">
+          <button type="button" class="btn-cancel" onclick="closeModal('news-form-modal')">Batal</button>
+          <button type="submit" class="btn-submit">Simpan Berita</button>
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <!-- GALLERY UPLOAD MODAL (ADMIN ONLY) -->
+  <!--
+    ADMIN ONLY MODAL - UPLOAD FOTO GALERI
+    Modal ini HANYA dapat diakses oleh pengguna dengan role === 'admin'.
+    Semua entry points (tombol upload foto) sudah dilindungi dengan pengecekan role di JavaScript.
+  -->
+  <div id="gallery-upload-modal" class="modal-overlay" style="display:none;">
+    <div class="modal-box">
+      <button class="modal-close" onclick="closeModal('gallery-upload-modal')">✕</button>
+      <div class="modal-header">
+        <div class="modal-icon">🖼️</div>
+        <h2>Upload Foto Galeri</h2>
+        <p>Form ini hanya bisa diakses oleh Admin</p>
+      </div>
+      <form id="gallery-form" onsubmit="handleGalleryUpload(event)">
+        <div class="form-group">
+          <label>Judul Foto</label>
+          <input type="text" id="gallery-caption" placeholder="Judul atau keterangan foto" required />
+        </div>
+        <div class="form-group">
+          <label>Kategori</label>
+          <select id="gallery-category">
+            <option value="Kegiatan">Kegiatan PKK</option>
+            <option value="Pokja1">Pokja I</option>
+            <option value="Pokja2">Pokja II</option>
+            <option value="Pokja3">Pokja III</option>
+            <option value="Pokja4">Pokja IV</option>
+          </select>
+        </div>
+        <!-- ADMIN ONLY - INPUT UPLOAD FOTO -->
+        <div class="form-group">
+          <label>Pilih Foto</label>
+          <div class="file-upload-area" onclick="document.getElementById('gallery-image').click()">
+            <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="#004080" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="2" ry="2"></rect><circle cx="8.5" cy="8.5" r="1.5"></circle><polyline points="21 15 16 10 5 21"></polyline></svg>
+            <p>Klik untuk pilih foto</p>
+          </div>
+          <input type="file" id="gallery-image" accept="image/*" style="display:none;" onchange="previewGalleryImage(event)" />
+          <img id="gallery-image-preview" src="" alt="Preview" style="display:none; max-width:100%; border-radius:8px; margin-top:8px;" />
+        </div>
+        <div class="form-actions">
+          <button type="button" class="btn-cancel" onclick="closeModal('gallery-upload-modal')">Batal</button>
+          <button type="submit" class="btn-submit">Upload Foto</button>
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <!-- NEWS DETAIL MODAL -->
+  <div id="news-detail-modal" class="modal-overlay" style="display:none;">
+    <div class="modal-box modal-wide">
+      <button class="modal-close" onclick="closeModal('news-detail-modal')">✕</button>
+      <div id="news-detail-content"></div>
+    </div>
+  </div>
+
+  <!-- TOAST NOTIFICATION -->
+  <div id="toast" class="toast" style="display:none;"></div>
+
+  <!-- LIGHTBOX -->
+  <div id="lightbox" class="lightbox" style="display:none;" onclick="closeLightbox()">
+    <button class="lightbox-close" onclick="closeLightbox()">✕</button>
+    <img id="lightbox-img" src="" alt="" />
+    <p id="lightbox-caption"></p>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
